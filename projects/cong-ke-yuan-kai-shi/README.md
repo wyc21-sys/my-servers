@@ -1,18 +1,17 @@
 # 《从科员开始》进度归档
 
-这是政务系统模拟器《从科员开始》（TapTap 制造）从立项到当前版本的完整进度快照，由主对话豆包按用户要求打包上传。
+这是政务系统模拟器《从科员开始》（TapTap 制造）从立项到当前版本的进度快照，由主对话豆包按用户要求打包上传。
 
 ## 当前状态
-- 版本：**v3.5**（2026-12-23）
-- 专项验收：场景案与轻量核实专项 **702/702 PASSED**，v2.5 主回归 **453/453 PASSED**
-- 手机端（390×844）截图验收：查材料页、电话核实页、签批桌、结果回执页全部通过
-- 结果页逻辑验证：**11/11 PASSED**
+- 版本：**v3.6**（2026-12-24）
+- 本轮交付：`v25_s01《汇报名单上换了个名字》` 升格为 3 场景可交互办案（查材料 → 电话核实 → 签批）
+- 专项验收：场景案专项 **789/789 PASSED**，v2.5 主回归 **453/453 PASSED**，逻辑回归 **80730/80730 PASSED**
 - 项目本地路径：`D:\TapTapMaker\projects\cong-ke-yuan-kai-shi`
 
 ## 归档文件
-- [`cong-ke-yuan-kai-shi-progress-2026-12-23.zip`](projects/cong-ke-yuan-kai-shi/cong-ke-yuan-kai-shi-progress-2026-12-23.zip)：完整进度包（4,381,071 字节，SHA256 `0a33377b4dae852864a5cc94bd88cd6cf8fb38f2a9784c1c7be820693bdabe36`）
-- [`验收记录_v3.5.md`](projects/cong-ke-yuan-kai-shi/验收记录_v3.5.md)：最新验收记录
-- 压缩包包含：`docs/`（58 份文档）、`scripts/`（Lua 游戏代码）、`tools/`（生成与验证工具）、`assets/`、`.project/`、`AGENTS.md`、`CLAUDE.md`、`dist/acceptance`、`dist/evidence`、`dist/validation`、`dist/validate-v31-*`、`dist/screens/v3.5-*`（仅最新截图）、`cong-ke-yuan-progress`（进度监控脚本与基线 `manifest.txt`）。
+- [`cong-ke-yuan-kai-shi-progress-2026-12-24.zip`](projects/cong-ke-yuan-kai-shi/cong-ke-yuan-kai-shi-progress-2026-12-24.zip)：完整进度包（4,539,483 字节，SHA256 `bf258e03937a2098efab656ae36fb4a9acf2fdecb3c303005f1d5218ad21b413`）
+- [`验收记录_v3.6.md`](projects/cong-ke-yuan-kai-shi/验收记录_v3.6.md)：最新验收记录
+- 压缩包包含：`docs/`（59 份文档）、`scripts/`、`tools/`、`assets/`、`.project/`、`AGENTS.md`、`CLAUDE.md`、`dist/acceptance`、`dist/evidence`、`dist/validation`、`dist/validate-v31-*`、`dist/screens/v3.5-*`（v3.6 未改 UI，沿用最新截图）、`cong-ke-yuan-progress`。
 
 ## 迭代记录（文档概要）
 - v0.1–v0.7：月度循环、事件库、职级与能上能下/升降机制、战线与身份卡
@@ -20,6 +19,7 @@
 - v1.2–v1.5：季度经营与限期整改、后果链、条线规则试点
 - v2.0–v2.5：竞品同款月循环、The Official's Path 对齐、外审校准、事件精修、首局叙事精修
 - v2.6–v3.5：政务协同办公系统、场景案卷、会务主案与快件、轻量办案快件、应急场景样板案、常规月场景案与游戏思维逻辑
+- v3.6：常规月场景案《汇报名单上换了个名字》升格（3 场景、3 材料、2 人、2 联系对象、6 分支）
 
 ## 主要文档
 - `docs/Demo说明.md`
@@ -80,3 +80,4 @@
 - `docs/验收记录_v3.3_轻量办案快件.md`
 - `docs/验收记录_v3.4_应急场景样板案.md`
 - `docs/验收记录_v3.5_常规月场景案与游戏思维逻辑.md`
+- `docs/验收记录_v3.6_v25_s01常规月场景案.md`
